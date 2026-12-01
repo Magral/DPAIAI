@@ -1,11 +1,11 @@
 {
-  "period": "2026-11",
-  "checked_at": "2026-11-01T10:38:22.962263+00:00",
-  "source_commit": "bfab0230bf40ec8f98d71149c579ac64a20c0d11",
-  "sequence": 1793529510,
-  "strategies": 294,
-  "sources_fetched": 6,
-  "envelope_sha256": "3f2fc3b48c998b18f079ea761e0db42aa0154f744c6050f98c0150a59dcd7e0a",
+  "period": "2026-12",
+  "checked_at": "2026-12-01T21:33:44.275936+00:00",
+  "source_commit": "ed081111ccc911b83d4177e9173c3b05b840ee02",
+  "sequence": 1796160836,
+  "strategies": 408,
+  "sources_fetched": 14,
+  "envelope_sha256": "af44c237e8b8ab319684ae2e09ede458cf77f51be41fefcdfbf033f9502d49f5",
   "sources": [
     {
       "id": "byebyedpi",
@@ -75,6 +75,51 @@
     {
       "id": "upstream",
       "status": "fetched",
+      "new": 0
+    },
+    {
+      "id": "cherret-default",
+      "status": "fetched",
+      "new": 0
+    },
+    {
+      "id": "cherret-test-speed-1",
+      "status": "fetched",
+      "new": 0
+    },
+    {
+      "id": "cherret-test-speed-2",
+      "status": "fetched",
+      "new": 0
+    },
+    {
+      "id": "cherret-youtube-fix-mts",
+      "status": "fetched",
+      "new": 0
+    },
+    {
+      "id": "cherret-yt-ds-r34",
+      "status": "fetched",
+      "new": 0
+    },
+    {
+      "id": "cherret-yt-new-fix",
+      "status": "fetched",
+      "new": 0
+    },
+    {
+      "id": "bariskeser-presets",
+      "status": "fetched",
+      "new": 0
+    },
+    {
+      "id": "android-discussion318",
+      "status": "fetched",
+      "new": 0
+    },
+    {
+      "id": "b-checker",
+      "status": "fetch failed; snapshot retained",
       "new": 0
     }
   ]
